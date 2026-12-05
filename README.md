@@ -1,5 +1,7 @@
 # sovo. support
 
+<img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/sovo.webp" width="72" height="72" alt="">
+
 Support and privacy for sovo., an audiobook player for your own DRM-free books on iPhone, iPad and Mac.
 
 [Import help](SUPPORT.md) · [Privacy policy](PRIVACY.md) · [App Store](https://apps.apple.com/app/id6834434329)
