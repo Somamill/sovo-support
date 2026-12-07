@@ -54,4 +54,4 @@ sovo. does not include advertising, a developer analytics service or cross-app t
 
 ## Your choices and contact
 
-You can disable optional network integrations and iCloud, remove books and connections, and delete the app's data through your device settings. Removing local data does not necessarily remove copies retained by iCloud, external servers, your original Files library or backups. For privacy questions or support, open an issue at https://github.com/Somamill/sovo/issues. Do not post passwords, tokens or private files in a public issue.
+You can disable optional network integrations and iCloud, remove books and connections, and delete the app's data through your device settings. Removing local data does not necessarily remove copies retained by iCloud, external servers, your original Files library or backups. For privacy questions, [email Max](mailto:max@miller-max.com). For general support, use the [public support issue tracker](https://github.com/Somamill/sovo-support/issues). Do not post passwords, tokens or private files in a public issue.
