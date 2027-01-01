@@ -8,6 +8,6 @@ Dans Réglages : synchronisation iCloud privée facultative, étagères Goodread
 
 [Guide détaillé en anglais](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 Une question, une idée ou un bug à signaler ? [Écrivez à Max](mailto:max@miller-max.com). Vos retours sont toujours les bienvenus.

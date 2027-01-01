@@ -8,6 +8,6 @@ Optionale private iCloud-Synchronisierung, schreibgeschützte Goodreads-Regale u
 
 [Ausführliche Anleitung auf Englisch](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 Fragen, Ideen oder einen Fehler entdeckt? [Schreib Max](mailto:max@miller-max.com). Feedback ist immer willkommen.

@@ -8,6 +8,6 @@ En Ajustes encontrarás sincronización privada opcional con iCloud, estantería
 
 [Guía completa en inglés](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 ¿Tienes una pregunta, una idea o has encontrado un fallo? [Escribe a Max](mailto:max@miller-max.com). Nos encantará leerte.
