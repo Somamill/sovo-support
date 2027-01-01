@@ -8,6 +8,6 @@
 
 [الدليل الكامل بالإنجليزية](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 هل لديك سؤال أو فكرة، أو لاحظت مشكلة؟ [راسل Max](mailto:max@miller-max.com). نرحّب دائمًا بملاحظاتك.

@@ -8,6 +8,6 @@ Pengaturan menyediakan sinkronisasi iCloud pribadi opsional, rak Goodreads hanya
 
 [Panduan lengkap dalam bahasa Inggris](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 Ada pertanyaan, ide, atau menemukan masalah? [Kirim email ke Max](mailto:max@miller-max.com). Masukan selalu diterima.

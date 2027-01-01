@@ -8,6 +8,6 @@
 
 [Подробное руководство на английском](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 Есть вопрос, идея или нашли ошибку? [Напишите Максу](mailto:max@miller-max.com). Мы всегда рады отзывам.

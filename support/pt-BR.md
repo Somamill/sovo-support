@@ -8,6 +8,6 @@ Os Ajustes incluem sincronização privada opcional pelo iCloud, estantes do Goo
 
 [Guia completo em inglês](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 Tem uma pergunta, uma ideia ou encontrou um problema? [Escreva para Max](mailto:max@miller-max.com). Seu feedback é sempre bem-vindo.

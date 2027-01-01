@@ -13,7 +13,7 @@ https://github.com/Somamill/sovo-support/blob/main/samples/AUDIO-CREDITS.md
 Lewis Carroll, read by Kara Shallenberg (LibriVox, 2010). Public-domain recording in the USA; regional status may vary. No protected commercial audio is supplied. User imports must be authorized. Audio is not uploaded for metadata matching.
 
 Reading shelves: Settings → Goodreads is optional. Provider sign-in takes place on Goodreads/Amazon in a separate app-owned website session. It is read-only shelf integration, not automatic listening-progress writeback. Provider CAPTCHA/private shelves can limit access. CSV snapshot import needs no login; sample and instructions:
-https://github.com/Somamill/sovo-support/blob/main/REVIEW.md
+[CSV import instructions and sample](SUPPORT.md#optional-connections)
 There is no sovo. account creation/deletion, public feed, messaging or user-content hosting. Disconnect removes local provider connection data; external accounts are administered by their providers. No paid features or IAP.
 
 External services: optional Apple iCloud Drive/key-value storage; Apple Books Search and Open Library for bibliographic metadata/covers; Wikipedia/Wikimedia for attributed biographies/portraits; Goodreads/Amazon and provider CAPTCHA resources; optional user-configured Audiobookshelf/Jellyfin/HTTPS servers and trusted-LAN transfer; LibriVox/Internet Archive optional classic and GitHub-hosted review sample. No runtime AI service or advertising SDK. iCloud requires the user's Apple account and enabled Drive; provider cookies stay per device.

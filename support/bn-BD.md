@@ -8,6 +8,6 @@
 
 [ইংরেজিতে বিস্তারিত নির্দেশিকা](../SUPPORT.md)
 
-[GitHub](https://github.com/Somamill/sovo/issues)
+[GitHub](https://github.com/Somamill/sovo-support/issues)
 
 কোনো প্রশ্ন, পরামর্শ বা সমস্যা আছে? [Max-কে ইমেল করুন](mailto:max@miller-max.com)। আপনার মতামত সবসময় স্বাগত।
